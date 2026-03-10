@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Satellite 3D</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Biblioteca do Globo 3D (DEVE vir antes do script.js) -->
+    <script src="//unpkg.com/globe.gl"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- O GLOBO OCUPA O FUNDO -->
+    <div id="globeViz"></div>
+
+    <!-- INTERFACE -->
+    <div class="ui-overlay">
+        <div class="container">
+            <header>
+                <h1>WEATHER SATELLITE</h1>
+                <p>SCANNER GLOBAL DE PREVISÃO</p>
+            </header>
+
+            <div class="search-box">
+                <input type="text" id="cidadeInput" placeholder="BUSCAR CIDADE...">
+                <button id="btnBuscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button id="btnGps" class="gps-btn">
+                    <i class="fas fa-location-crosshairs"></i>
+                </button>
+            </div>
+
+            <!-- HISTÓRICO -->
+            <div id="historicoContainer" class="historico"></div>
+
+            <!-- CARD DE RESULTADO -->
+            <main id="weatherCard" class="weather-card hidden">
+                <h2 id="cidadeNome">--</h2>
+                <div class="temp-container">
+                    <img id="climaIcone" src="" alt="">
+                    <span id="temperatura">--°C</span>
+                </div>
+                <p id="descricao">--</p>
+                <div class="detalhes">
+                    <p id="umidade">Umidade: --%</p>
+                    <p id="coordsText" style="font-size: 0.7rem; color: #38bdf8; margin-top: 10px;">LAT: -- | LON: --</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- SEU SCRIPT SEMPRE NO FINAL -->
+    <script src="script.js"></script>
+</body>
+</html>
